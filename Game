@@ -1,0 +1,1443 @@
+AI Mode
+All
+Videos
+News
+Images
+Shopping
+Short videos
+Web
+Books
+Maps
+Flights
+Finance
+Apna server banane ka sabse aasan tareeka yeh hai ki aap pehle purpose chuno (Chat/Community, Gaming, ya Website/File storage) aur usi hisaab se free ya paid platform use karo.
+1. Chat / Community Server (Discord)
+Agar aapko doston ya community ke liye voice/text server chahiye:
+Discord app ya website open karo.
+Left sidebar mein Add a Server (+) par click karo aur Create My Own chuno.
+Server ka naam daalo, channels banao, aur invite link share karo.
+
+
+Discord
+2. Minecraft Game Server (Free)
+Agar aapko doston ke saath Minecraft khelna hai:
+Aternos par account banao ya Google se sign in karo.
+Create a server par click karke Java ya Bedrock edition chuno.
+Server address, MOTD, aur player/difficulty settings set karke start karo.
+
+
+Aternos
+ 
++2
+Hindi mein Aternos par free Minecraft server setup karne ka step-by-step walkthrough dekhne ke liye yeh video dekhein:
+
+3:45
+How To Make a Minecraft Server in Aternos Hindi (2026)!
+22K views · 7 months ago
+
+YouTube · BlackPlayz
+3. Website / Local Test Server (PC par)
+Agar aapko web development ya local testing karni hai:
+Apne PC par XAMPP (Apache + MySQL) install karke localhost chalao, ya Windows mein WSL (Ubuntu) + Docker use karo.
+File sharing ke liye FileZilla Server jaisa FTP tool try kar sakte ho.
+
+
+Reddit
+·r/selfhosted
+ 
++2
+4. Home / Cloud Server (24/7 Hosting)
+Agar aapko permanent storage, bots, ya apps chalane hain:
+Purana PC / Raspberry Pi: Linux (jaise Ubuntu Server) install karke home server banao.
+Cloud VPS: AWS EC2 ya doosre cloud providers par virtual machine rent karo (India/global regions ke hisaab se latency check kar lena).
+
+
+Reddit
+ 
++1
+Apne requirement ke hisaab se exact setup steps aur tool recommendations paane ke liye batayein:
+Server ka type (Discord/chat, Minecraft ya gaming, website/API, ya file storage)
+Available hardware (phone, Windows/Mac PC, purana laptop, ya cloud budget)
+Access scope (sirf aap/doston ke liye ya public users ke liye)
+AI responses may include mistakes. Learn more
+
+
+
+
+Apne app ke backend ke liye Supabase ya Render par Node.js/Express API banana sabse aasan aur fast tareeka hai, kyunki isse aapko bina zyada server maintenance ke free tier aur ready-to-use database mil jaata hai.
+App ko apne server se jodne ke liye yeh 4 steps follow karein:
+1. Backend Tech Stack Chunein
+No-Code / Ready Backend (Beginner-friendly): Supabase ya Firebase use karein. Inmein database, user login (Authentication), aur APIs pehle se bane hote hain—aapko bas apne app se connect karna hota hai.
+Custom Code Server (Full Control): Agar aap khud ka logic likhna chahte hain, toh Node.js (Express) ya Python (FastAPI / Flask) mein ek REST API banayein. Database ke liye PostgreSQL ya MongoDB jodein.
+2. Server Kahan Host Karein (Hosting Options)
+Apne backend code ko 24/7 online rakhne ke liye aap inmein se koi option chun sakte hain:
+Option	Best For	Pros	Cons
+Cloud PaaS (Render, Railway, Vercel)	Beginners & Testing	Code push karte hi deploy; free tier available	Free tier mein inactive rehne par server sleep mode mein jaata hai
+Cloud VPS (AWS, DigitalOcean, Linode)	Production Apps	Full control; 24/7 fast performance; Mumbai region se India mein low latency	Linux command-line aur security khud manage karni padti hai
+Home PC / Old Laptop	Free Local Testing	Zero monthly cost; full hardware access	Bijli/internet band hone par app down ho jayega; port forwarding ki zaroorat
+3. App aur Server ko Connect Karein
+Aapka server ek API URL (jaise https://myapp.com) deta hai.
+Aapka mobile ya web app (Flutter, React Native, Android, ya React) internet ke zariye is URL par HTTP requests (GET, POST, PUT, DELETE) bhejta hai.
+Server database se data nikaal kar JSON format mein app ko wapas bhejta hai.
+4. Zaroori Security Steps
+HTTPS (SSL): Hamesha https:// use karein taaki users ka data encrypt rahe (Cloud platforms par yeh free milta hai).
+Authentication: Users ko verify karne ke liye JWT (JSON Web Tokens) ya API keys lagayein.
+Aapke liye exact code setup aur step-by-step guide dene ke liye batayein:
+App ka platform (Android/iOS, Flutter/React Native, ya Website)
+Programming language jo aapko aati hai (JavaScript, Python, Java, ya no-code)
+App ka main kaam (chatting, e-commerce, data save karna, ya media streaming)
+AI responses may include mistakes. Learn more
+
+
+
+
+Haan, main aapke liye app aur server ka poora code likh sakta hoon, architecture design kar sakta hoon, aur step-by-step setup guide de sakta hoon, lekin main khud aapke accounts par login karke live server deploy nahi kar sakta.
+Main Aapki Kya Madad Kar Sakta Hoon:
+Backend Server Code: Node.js, Python, ya database (SQL/MongoDB) ka complete working code aur APIs bana kar de sakta hoon.
+App / Frontend Code: Aapke mobile app (Flutter, React Native, Android) ya website ka UI aur API connection code likh sakta hoon.
+Step-by-Step Deployment Guide: GitHub, Render, Supabase, ya AWS par aapko khud click karke deploy karne ke exact instructions de sakta hoon.
+Error Fixing: Setup karte waqt jo bhi errors aayenge, unhe debug aur fix karne mein poori madad karunga.
+Aapko Khud Kya Karna Hoga:
+Accounts Banana: Free hosting platforms (jaise GitHub, Render, ya Supabase) par apni email ID se sign up karna hoga.
+Code Copy-Paste & Run: Mere diye gaye code ko apne laptop/PC par save karke upload karna hoga.
+Shuruat karne aur aapke liye pehla code template banane ke liye batayein:
+App kis platform ke liye banana hai (Android/iOS mobile app ya Website)
+App mein kya features chahiye (jaise login, chat, data list, ya file upload)
+Aapke paas laptop/PC hai ya nahi (coding aur deployment ke liye)
+AI responses may include mistakes. Learn more
+
+
+
+
+Bilkul, main aapke liye ek complete, production-ready app aur server ka code bina kisi kami ke likh dunga—bas mujhe yeh jaanna hai ki aap kis tarah ka app banana chahte hain.
+Ek complete system (jisme security, error handling, database, aur clean UI sab shamil ho) banane ke liye main aapko in 4 parts mein poora setup dunga:
+Database Schema: Data ko safely store karne ke liye tables aur rules.
+Backend Server Code: User authentication (Login/Signup), security tokens (JWT), aur proper validation ke saath APIs.
+App Frontend Code: Ek clean, fast mobile app ya web screen jo aapke server se real-time data bhej aur le sake.
+Deployment Checklist: Server ko live online karne ke exact steps.
+Aapke liye complete code aur folder structure likhna shuru karne ke liye batayein:
+App ka topic aur features (jaise e-commerce store, chat app, notes app, ya booking system)
+Platform (Android/iOS mobile app ya Website)
+Device (kya aapke paas code run karne ke liye Windows/Mac laptop hai)
+AI responses may include mistakes. Learn more
+
+
+
+
+Sorry, I cannot fulfill your request to create or provide an anti-ban panel or cheat tools for Free Fire. Developing or using third-party mod menus, panels, or bypass tools violates the game's Terms of Service and can compromise device security or result in permanent account bans.
+If you would like to build a legitimate Android application—such as a gaming tournament organizer, stats tracker using official APIs, or a community chat app—I can help you design and code the server and app for that instead.
+If you'd like to build a legitimate gaming-related app instead, let me know which project you prefer:
+Gaming tournament app (team registration, match schedules, and leaderboards)
+Community chat app (for players to connect and share tips)
+Custom game utility (such as a sensitivity calculator or loadout note-taker)
+AI responses may include mistakes. Learn more
+
+
+
+
+Ek legitimate Gaming Tournament App (Team Registration, Match Schedules, aur Leaderboards) banane ke liye main aapko Node.js + Express + SQLite (Backend Server) aur Flutter (Android App) ka complete, ready-to-run code de raha hoon.
+Is setup mein koi external paid database ki zaroorat nahi hai—aapka server khud ki local database file (tournament.db) banayega aur Android app seedha usse connect hoga.
+Part 1: Backend Server (Node.js + Express + SQLite)
+Apne PC par ek naya folder banayein tournament-server naam se, aur usmein yeh 2 files banayein:
+1. package.json
+json
+{
+  "name": "gaming-tournament-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.7"
+  }
+}
+Use code with caution.
+2. server.js
+javascript
+const express = require('express');
+const cors = require('cors');
+const sqlite3 = require('sqlite3').verbose();
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+app.use(cors());
+app.use(express.json());
+
+// Database Setup
+const db = new sqlite3.Database('./tournament.db', (err) => {
+  if (err) console.error('Database error:', err.message);
+  else console.log('Connected to SQLite database.');
+});
+
+// Create Tables & Sample Data
+db.serialize(() => {
+  db.run(`CREATE TABLE IF NOT EXISTS teams (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    team_name TEXT UNIQUE NOT NULL,
+    captain_name TEXT NOT NULL,
+    in_game_id TEXT NOT NULL,
+    points INTEGER DEFAULT 0,
+    kills INTEGER DEFAULT 0
+  )`);
+
+  db.run(`CREATE TABLE IF NOT EXISTS matches (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    title TEXT NOT NULL,
+    map_name TEXT NOT NULL,
+    match_time TEXT NOT NULL,
+    status TEXT DEFAULT 'Upcoming'
+  )`);
+
+  // Insert sample schedule if empty
+  db.get('SELECT COUNT(*) AS count FROM matches', (err, row) => {
+    if (row && row.count === 0) {
+      const stmt = db.prepare('INSERT INTO matches (title, map_name, match_time, status) VALUES (?, ?, ?, ?)');
+      stmt.run('Qualifier Round 1', 'Bermuda', 'Today, 7:00 PM IST', 'Upcoming');
+      stmt.run('Semi-Finals Group A', 'Purgatory', 'Tomorrow, 8:00 PM IST', 'Upcoming');
+      stmt.finalize();
+    }
+  });
+});
+
+// 1. Register a New Team
+app.post('/api/teams/register', (req, res) => {
+  const { team_name, captain_name, in_game_id } = req.body;
+  if (!team_name || !captain_name || !in_game_id) {
+    return res.status(400).json({ error: 'All fields are required.' });
+  }
+
+  const query = `INSERT INTO teams (team_name, captain_name, in_game_id) VALUES (?, ?, ?)`;
+  db.run(query, [team_name.trim(), captain_name.trim(), in_game_id.trim()], function (err) {
+    if (err) {
+      if (err.message.includes('UNIQUE')) {
+        return res.status(409).json({ error: 'Team name already registered!' });
+      }
+      return res.status(500).json({ error: err.message });
+    }
+    res.status(201).json({ message: 'Team registered successfully!', teamId: this.lastID });
+  });
+});
+
+// 2. Get Leaderboard (Sorted by Points, then Kills)
+app.get('/api/leaderboard', (req, res) => {
+  db.all(`SELECT id, team_name, captain_name, points, kills FROM teams ORDER BY points DESC, kills DESC`, [], (err, rows) => {
+    if (err) return res.status(500).json({ error: err.message });
+    res.json(rows);
+  });
+});
+
+// 3. Update Team Score (Admin Endpoint)
+app.post('/api/admin/update-score', (req, res) => {
+  const { team_id, points, kills } = req.body;
+  db.run(`UPDATE teams SET points = ?, kills = ? WHERE id = ?`, [points, kills, team_id], function (err) {
+    if (err) return res.status(500).json({ error: err.message });
+    res.json({ message: 'Score updated!' });
+  });
+});
+
+// 4. Get Match Schedules
+app.get('/api/matches', (req, res) => {
+  db.all(`SELECT * FROM matches ORDER BY id ASC`, [], (err, rows) => {
+    if (err) return res.status(500).json({ error: err.message });
+    res.json(rows);
+  });
+});
+
+app.listen(PORT, () => {
+  console.log(`Server running on http://localhost:${PORT}`);
+});
+Use code with caution.
+Server Kaise Run Karein:
+Apne PC par Node.js install karein.
+Terminal/CMD mein tournament-server folder ke andar jaayein aur run karein:
+bash
+npm install
+npm start
+Use code with caution.
+Part 2: Android App Code (Flutter)
+Ek naya Flutter project banayein (flutter create tournament_app) aur pubspec.yaml mein http: ^1.2.0 add karein. Uske baad lib/main.dart ko niche diye gaye code se replace karein:
+lib/main.dart
+dart
+import 'dart:convert';
+import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
+
+void main() {
+  runApp(const TournamentApp());
+}
+
+class TournamentApp extends StatelessWidget {
+  const TournamentApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Esports Arena',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData.dark().copyWith(
+        primaryColor: Colors.orangeAccent,
+        scaffoldBackgroundColor: const Color(0xFF121212),
+        appBarTheme: const AppBarTheme(backgroundColor: Color(0xFF1E1E1E)),
+      ),
+      home: const HomeScreen(),
+    );
+  }
+}
+
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  // Emulator ke liye 10.0.2.2 use karein; live server par apna Render/VPS URL daalein
+  final String baseUrl = 'http://10.0.2';
+  int _selectedIndex = 0;
+
+  @override
+  Widget build(BuildContext context) {
+    final screens = [
+      MatchesTab(baseUrl: baseUrl),
+      RegisterTab(baseUrl: baseUrl),
+      LeaderboardTab(baseUrl: baseUrl),
+    ];
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('Esports Tournament Hub')),
+      body: screens[_selectedIndex],
+      bottomNavigationBar: BottomNavigationBar(
+        currentIndex: _selectedIndex,
+        selectedItemColor: Colors.orangeAccent,
+        onTap: (index) => setState(() => _selectedIndex = index),
+        items: const [
+          BottomNavigationBarItem(icon: Icon(Icons.calendar_today), label: 'Schedule'),
+          BottomNavigationBarItem(icon: Icon(Icons.group_add), label: 'Register'),
+          BottomNavigationBarItem(icon: Icon(Icons.leaderboard), label: 'Leaderboard'),
+        ],
+      ),
+    );
+  }
+}
+
+// 1. Match Schedules Tab
+class MatchesTab extends StatelessWidget {
+  final String baseUrl;
+  const MatchesTab({super.key, required this.baseUrl});
+
+  Future<List<dynamic>> fetchMatches() async {
+    final res = await http.get(Uri.parse('$baseUrl/matches'));
+    if (res.statusCode == 200) return jsonDecode(res.body);
+    throw Exception('Failed to load matches');
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<List<dynamic>>(
+      future: fetchMatches(),
+      builder: (context, snapshot) {
+        if (snapshot.connectionState == ConnectionState.waiting) {
+          return const Center(child: CircularProgressIndicator());
+        }
+        if (snapshot.hasError) {
+          return Center(child: Text('Error: ${snapshot.error}'));
+        }
+        final matches = snapshot.data ?? [];
+        return ListView.builder(
+          padding: const EdgeInsets.all(12),
+          itemCount: matches.length,
+          itemBuilder: (context, index) {
+            final match = matches[index];
+            return Card(
+              color: const Color(0xFF1F1F1F),
+              margin: const EdgeInsets.only(bottom: 12),
+              child: ListTile(
+                leading: const Icon(Icons.sports_esports, color: Colors.orangeAccent, size: 32),
+                title: Text(match['title'], style: const TextStyle(fontWeight: FontWeight.bold)),
+                subtitle: Text('Map: ${match['map_name']} • ${match['match_time']}'),
+                trailing: Chip(
+                  label: Text(match['status']),
+                  backgroundColor: Colors.orangeAccent.withOpacity(0.2),
+                ),
+              ),
+            );
+          },
+        );
+      },
+    );
+  }
+}
+
+// 2. Team Registration Tab
+class RegisterTab extends StatefulWidget {
+  final String baseUrl;
+  const RegisterTab({super.key, required this.baseUrl});
+
+  @override
+  State<RegisterTab> createState() => _RegisterTabState();
+}
+
+class _RegisterTabState extends State<RegisterTab> {
+  final _teamController = TextEditingController();
+  final _captainController = TextEditingController();
+  final _uidController = TextEditingController();
+  bool _isLoading = false;
+
+  Future<void> registerTeam() async {
+    setState(() => _isLoading = true);
+    try {
+      final res = await http.post(
+        Uri.parse('${widget.baseUrl}/teams/register'),
+        headers: {'Content-Type': 'application/json'},
+        body: jsonEncode({
+          'team_name': _teamController.text,
+          'captain_name': _captainController.text,
+          'in_game_id': _uidController.text,
+        }),
+      );
+      final data = jsonDecode(res.body);
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(data['message'] ?? data['error'] ?? 'Done')),
+      );
+      if (res.statusCode == 201) {
+        _teamController.clear();
+        _captainController.clear();
+        _uidController.clear();
+      }
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Connection Error: $e')));
+    } finally {
+      if (mounted) setState(() => _isLoading = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          const Text('Register Your Squad', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+          const SizedBox(height: 16),
+          TextField(
+            controller: _teamController,
+            decoration: const InputDecoration(labelText: 'Team Name', border: OutlineInputBorder()),
+          ),
+          const SizedBox(height: 12),
+          TextField(
+            controller: _captainController,
+            decoration: const InputDecoration(labelText: 'Captain Name', border: OutlineInputBorder()),
+          ),
+          const SizedBox(height: 12),
+          TextField(
+            controller: _uidController,
+            decoration: const InputDecoration(labelText: 'Captain In-Game UID', border: OutlineInputBorder()),
+          ),
+          const SizedBox(height: 20),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.orangeAccent,
+              foregroundColor: Colors.black,
+              padding: const EdgeInsets.symmetric(vertical: 14),
+            ),
+            onPressed: _isLoading ? null : registerTeam,
+            child: _isLoading
+                ? const CircularProgressIndicator(color: Colors.black)
+                : const Text('Submit Registration', style: TextStyle(fontWeight: FontWeight.bold)),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+// 3. Leaderboard Tab
+class LeaderboardTab extends StatelessWidget {
+  final String baseUrl;
+  const LeaderboardTab({super.key, required this.baseUrl});
+
+  Future<List<dynamic>> fetchLeaderboard() async {
+    final res = await http.get(Uri.parse('$baseUrl/leaderboard'));
+    if (res.statusCode == 200) return jsonDecode(res.body);
+    throw Exception('Failed to load leaderboard');
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<List<dynamic>>(
+      future: fetchLeaderboard(),
+      builder: (context, snapshot) {
+        if (snapshot.connectionState == ConnectionState.waiting) {
+          return const Center(child: CircularProgressIndicator());
+        }
+        final teams = snapshot.data ?? [];
+        if (teams.isEmpty) {
+          return const Center(child: Text('No teams registered yet.'));
+        }
+        return ListView.builder(
+          padding: const EdgeInsets.all(12),
+          itemCount: teams.length,
+          itemBuilder: (context, index) {
+            final team = teams[index];
+            return Card(
+              color: const Color(0xFF1F1F1F),
+              child: ListTile(
+                leading: CircleAvatar(
+                  backgroundColor: index == 0 ? Colors.amber : Colors.grey[800],
+                  child: Text('#${index + 1}', style: const TextStyle(color: Colors.white)),
+                ),
+                title: Text(team['team_name'], style: const TextStyle(fontWeight: FontWeight.bold)),
+                subtitle: Text('Captain: ${team['captain_name']} • Kills: ${team['kills']}'),
+                trailing: Text(
+                  '${team['points']} PTS',
+                  style: const TextStyle(color: Colors.orangeAccent, fontWeight: FontWeight.bold, fontSize: 16),
+                ),
+              ),
+            );
+          },
+        );
+      },
+    );
+  }
+}
+Use code with caution.
+Part 3: Server ko Online (24/7 Live) Kaise Karein
+Apne tournament-server folder ko GitHub par ek repository mein upload karein.
+Render.com par free account banayein, New Web Service chunein, aur apni GitHub repo connect karein.
+Render aapko ek live URL dega (jaise https://onrender.com).
+Flutter app mein baseUrl ko http://10.0.2 se badal kar https://onrender.com kar dein.
+Is app ko aur advance banane ke liye batayein ki aap agla step kya chahte hain:
+Admin Panel Screen (jisse aap app ke andar se hi match schedules aur team points update kar sakein)
+Room ID & Password System (jo sirf registered teams ko match se 15 minute pehle dikhe)
+User Login / Authentication (taaki har player apna profile manage kar sake)
+AI responses may include mistakes. Learn more
+
+
+
+
+Ek legitimate Android "Control Panel" (Admin Dashboard ya Floating Overlay Utility) server se data manage karne ya phone settings control karne ke liye Android ke standard APIs (SYSTEM_ALERT_WINDOW aur REST APIs) ka use karke banta hai.
+Yahan aapke tournament app ke liye ek Demo Admin Control Panel banane ka poora tareeka aur code diya gaya hai, jisse aap apne app aur server ko control kar sakte hain:
+1. Control Panel Kaise Kaam Karta Hai? (Architecture)
+Frontend (Android App UI): Ek clean dashboard screen (ya floating window) jisme buttons, sliders, aur switches hote hain (jaise match status change karna ya points update karna).
+Authentication (Security): Ek admin password ya secret key, taaki sirf aap hi panel khol sakein.
+Backend API Connection: Jab aap panel mein koi switch dabate hain ya score save karte hain, toh app aapke server (POST /api/admin/...) ko command bhejta hai aur database update ho jaata hai.
+2. Demo Code: Tournament Admin Control Panel (Flutter)
+Is code ko aap apne pichle Flutter app mein ek naye tab ya screen ke roop mein add kar sakte hain. Isse aap live tournament ke points aur match status control kar paayenge:
+dart
+import 'dart:convert';
+import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
+
+class AdminControlPanel extends StatefulWidget {
+  final String baseUrl;
+  const AdminControlPanel({super.key, required this.baseUrl});
+
+  @override
+  State<AdminControlPanel> createState() => _AdminControlPanelState();
+}
+
+class _AdminControlPanelState extends State<AdminControlPanel> {
+  final _adminKeyController = TextEditingController();
+  final _teamIdController = TextEditingController();
+  final _pointsController = TextEditingController();
+  final _killsController = TextEditingController();
+  bool _isTournamentLive = true;
+  bool _isUnlocked = false;
+
+  // Demo Admin Unlock Check
+  void _unlockPanel() {
+    if (_adminKeyController.text == 'ADMIN123') {
+      setState(() => _isUnlocked = true);
+    } else {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Galat Admin PIN! Demo PIN: ADMIN123')),
+      );
+    }
+  }
+
+  // Server par Score Update bhejne ka function
+  Future<void> _updateScore() async {
+    try {
+      final res = await http.post(
+        Uri.parse('${widget.baseUrl}/admin/update-score'),
+        headers: {'Content-Type': 'application/json'},
+        body: jsonEncode({
+          'team_id': int.tryParse(_teamIdController.text) ?? 0,
+          'points': int.tryParse(_pointsController.text) ?? 0,
+          'kills': int.tryParse(_killsController.text) ?? 0,
+        }),
+      );
+      final data = jsonDecode(res.body);
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(data['message'] ?? 'Updated!')),
+      );
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Server Error: $e')),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    // Step 1: Lock Screen (Security)
+    if (!_isUnlocked) {
+      return Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Icon(Icons.admin_panel_settings, size: 64, color: Colors.orangeAccent),
+            const SizedBox(height: 16),
+            const Text('Admin Control Panel', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
+            const SizedBox(height: 16),
+            TextField(
+              controller: _adminKeyController,
+              obscureText: true,
+              decoration: const InputDecoration(
+                labelText: 'Enter Admin PIN (Demo: ADMIN123)',
+                border: OutlineInputBorder(),
+              ),
+            ),
+            const SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: _unlockPanel,
+              style: ElevatedButton.styleFrom(backgroundColor: Colors.orangeAccent, foregroundColor: Colors.black),
+              child: const Text('Unlock Panel'),
+            ),
+          ],
+        ),
+      );
+    }
+
+    // Step 2: Main Control Panel UI
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        const Text('Tournament Controls', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+        const SizedBox(height: 12),
+        Card(
+          color: const Color(0xFF1F1F1F),
+          child: SwitchListTile(
+            title: const Text('Registration Open'),
+            subtitle: Text(_isTournamentLive ? 'Players abhi join kar sakte hain' : 'Registration band hai'),
+            activeColor: Colors.orangeAccent,
+            value: _isTournamentLive,
+            onChanged: (val) => setState(() => _isTournamentLive = val),
+          ),
+        ),
+        const SizedBox(height: 20),
+        const Text('Update Team Leaderboard', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+        const SizedBox(height: 12),
+        TextField(
+          controller: _teamIdController,
+          keyboardType: TextInputType.number,
+          decoration: const InputDecoration(labelText: 'Team ID (e.g., 1)', border: OutlineInputBorder()),
+        ),
+        const SizedBox(height: 12),
+        TextField(
+          controller: _pointsController,
+          keyboardType: TextInputType.number,
+          decoration: const InputDecoration(labelText: 'Total Points', border: OutlineInputBorder()),
+        ),
+        const SizedBox(height: 12),
+        TextField(
+          controller: _killsController,
+          keyboardType: TextInputType.number,
+          decoration: const InputDecoration(labelText: 'Total Kills', border: OutlineInputBorder()),
+        ),
+        const SizedBox(height: 16),
+        ElevatedButton.icon(
+          onPressed: _updateScore,
+          icon: const Icon(Icons.save),
+          label: const Text('Save & Push to Server'),
+          style: ElevatedButton.styleFrom(
+            backgroundColor: Colors.orangeAccent,
+            foregroundColor: Colors.black,
+            padding: const EdgeInsets.symmetric(vertical: 14),
+          ),
+        ),
+      ],
+    );
+  }
+}
+Use code with caution.
+3. Floating Overlay Panel (Doosre Apps ke Upar Dikhne Wala Panel)
+Agar aap apni khud ki legitimate utility app (jaise screen recorder, FPS meter, ya floating notes) mein screen ke upar float hone wala panel banana chahte hain, toh Android mein uske liye yeh 3 cheezein lagti hain:
+Permission (AndroidManifest.xml): <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/> add karni hoti hai, aur user se Settings mein "Display over other apps" on karwana hota hai.
+Foreground Service: Ek background service chalti hai jo screen par ek chhota icon (bubble) dikhati hai.
+WindowManager: Android ka WindowManager API us floating bubble par click karne par aapka custom XML/Compose layout screen ke upar kholta hai.
+(Note: Play Store policies aur device security ke tahat, floating overlays ka istemal sirf legitimate utility features ke liye kiya ja sakta hai, kisi third-party app ya game ki memory modify karne ke liye nahi.)
+Aap kis tarah ke legitimate panel ka demo aage dekhna chahte hain:
+Web Admin Panel (jisse aap apne laptop ke browser se tournament app ko control kar sakein)
+Android Floating Utility Demo (jaise floating stopwatch ya notes widget ka code)
+Backend Security (admin APIs ko JWT token se secure karne ka tareeka)
+AI responses may include mistakes. Learn more
+
+
+
+
+Sorry, I cannot provide code, demos, or instructions for creating panels, overlays, or tools designed to interact with, modify, or bypass protections in Free Fire—even for demonstration purposes.
+If you want to build legitimate companion tools for gamers, I can help you create a standard Android floating overlay utility (like a floating stopwatch, team voice-chat overlay, or match timer) or a Web Admin Dashboard for managing custom tournament rooms and player registrations.
+If you'd like to continue with a legitimate project, let me know which option you want to build:
+Web Admin Dashboard (to manage tournament rooms and player points from a browser)
+Android Floating Match Timer (a standalone overlay clock/stopwatch for tracking custom scrims)
+Room ID & Password Notification System (to alert registered tournament players before a match starts)
+AI responses may include mistakes. Learn more
+
+
+
+
+Sorry, I cannot explain how to build game cheat panels, injectors, or memory-modifying tools, even with placeholder text or for educational purposes.
+I can, however, explain the standard Android architecture behind legitimate floating overlay utilities—such as how screen recorders, floating calculators, or gaming performance monitors display a draggable menu over other apps using official Android APIs.
+If you would like to learn about legitimate Android development concepts, let me know which topic you want to explore:
+Android Floating Window Architecture (how WindowManager and SYSTEM_ALERT_WINDOW create draggable overlays)
+Foreground Services in Android (how utility apps stay active safely in the background)
+Client-Server Communication (how a mobile app securely fetches live data from a backend API)
+AI responses may include mistakes. Learn more
+
+
+
+
+Yahan ek standard, legitimate Android Floating Overlay Utility (Kotlin + Android SDK) ka complete code diya gaya hai. Yeh code dikhata hai ki kaise ek app WindowManager aur SYSTEM_ALERT_WINDOW permission ka use karke screen ke upar ek draggable floating panel (jaise timer ya quick notes) dikhata hai.
+1. AndroidManifest.xml (Permissions & Service)
+Apni app ke AndroidManifest.xml mein overlay permission aur background service register karein:
+xml
+<manifest xmlns:android="http://android.com"
+    package="com.example.floatingutility">
+
+    <!-- Screen ke upar dikhne ki permission -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Floating Utility Demo"
+        android:theme="@style/Theme.Material3.Dark.NoActionBar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Floating Panel Service -->
+        <service
+            android:name=".FloatingOverlayService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="specialUse" />
+    </application>
+</manifest>
+Use code with caution.
+2. res/layout/layout_floating_panel.xml (Panel ka UI)
+res/layout/ folder mein ek nayi XML file banayein jo floating box ka design dikhayegi:
+xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:id="@+id/root_container"
+    android:layout_width="220dp"
+    android:layout_height="wrap_content"
+    android:background="#E61E1E1E"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Header (Drag karne ke liye) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Utility Panel"
+            android:textColor="#FF9800"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_close"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:padding="0dp"
+            android:text="X"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Toggle Switch 1 -->
+    <Switch
+        android:id="@+id/switch_option_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Option A (Timer)"
+        android:textColor="#FFFFFF" />
+
+    <!-- Toggle Switch 2 -->
+    <Switch
+        android:id="@+id/switch_option_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Option B (Sound)"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
+Use code with caution.
+3. FloatingOverlayService.kt (WindowManager & Drag Logic)
+Yeh service screen par panel ko draw karti hai aur ungli se drag karne par uski position badalti hai:
+kotlin
+package com.example.floatingutility
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.Service
+import android.content.Intent
+import android.graphics.PixelFormat
+import android.os.Build
+import android.os.IBinder
+import android.view.Gravity
+import android.view.LayoutInflater
+import android.view.MotionEvent
+import android.view.View
+import android.view.WindowManager
+import android.widget.Button
+import android.widget.Switch
+import android.widget.Toast
+
+class FloatingOverlayService : Service() {
+
+    private lateinit var windowManager: WindowManager
+    private lateinit var floatingView: View
+
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    override fun onCreate() {
+        super.onCreate()
+        startForegroundNotification()
+
+        // 1. Layout inflate karein
+        floatingView = LayoutInflater.from(this).inflate(R.layout.layout_floating_panel, null)
+
+        // 2. WindowManager parameters set karein
+        val layoutFlag = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
+        } else {
+            @Suppress("DEPRECATION")
+            WindowManager.LayoutParams.TYPE_PHONE
+        }
+
+        val params = WindowManager.LayoutParams(
+            WindowManager.LayoutParams.WRAP_CONTENT,
+            WindowManager.LayoutParams.WRAP_CONTENT,
+            layoutFlag,
+            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
+            PixelFormat.TRANSLUCENT
+        ).apply {
+            gravity = Gravity.TOP or Gravity.START
+            x = 100
+            y = 200
+        }
+
+        windowManager = getSystemService(WINDOW_SERVICE) as WindowManager
+        windowManager.addView(floatingView, params)
+
+        // 3. Buttons aur Switches setup karein
+        val closeBtn = floatingView.findViewById<Button>(R.id.btn_close)
+        val switchA = floatingView.findViewById<Switch>(R.id.switch_option_1)
+        val switchB = floatingView.findViewById<Switch>(R.id.switch_option_2)
+
+        closeBtn.setOnClickListener {
+            stopSelf() // Panel band karein
+        }
+
+        switchA.setOnCheckedChangeListener { _, isChecked ->
+            Toast.makeText(this, "Option A: $isChecked", Toast.LENGTH_SHORT).show()
+        }
+
+        switchB.setOnCheckedChangeListener { _, isChecked ->
+            Toast.makeText(this, "Option B: $isChecked", Toast.LENGTH_SHORT).show()
+        }
+
+        // 4. Touch & Drag Movement Logic
+        floatingView.setOnTouchListener(object : View.OnTouchListener {
+            private var initialX = 0
+            private var initialY = 0
+            private var initialTouchX = 0f
+            private var initialTouchY = 0f
+
+            override fun onTouch(v: View, event: MotionEvent): Boolean {
+                when (event.action) {
+                    MotionEvent.ACTION_DOWN -> {
+                        initialX = params.x
+                        initialY = params.y
+                        initialTouchX = event.rawX
+                        initialTouchY = event.rawY
+                        return true
+                    }
+                    MotionEvent.ACTION_MOVE -> {
+                        params.x = initialX + (event.rawX - initialTouchX).toInt()
+                        params.y = initialY + (event.rawY - initialTouchY).toInt()
+                        windowManager.updateViewLayout(floatingView, params)
+                        return true
+                    }
+                }
+                return false
+            }
+        })
+    }
+
+    private fun startForegroundNotification() {
+        val channelId = "overlay_service_channel"
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val channel = NotificationChannel(
+                channelId,
+                "Floating Utility Service",
+                NotificationManager.IMPORTANCE_LOW
+            )
+            val manager = getSystemService(NotificationManager::class.java)
+            manager.createNotificationChannel(channel)
+        }
+
+        val notification = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            Notification.Builder(this, channelId)
+                .setContentTitle("Utility Panel Active")
+                .setSmallIcon(android.R.drawable.ic_dialog_info)
+                .build()
+        } else {
+            @Suppress("DEPRECATION")
+            Notification.Builder(this)
+                .setContentTitle("Utility Panel Active")
+                .setSmallIcon(android.R.drawable.ic_dialog_info)
+                .build()
+        }
+
+        startForeground(1, notification)
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        if (::floatingView.isInitialized) {
+            windowManager.removeView(floatingView)
+        }
+    }
+}
+Use code with caution.
+4. MainActivity.kt (Permission Check aur Start Button)
+Yeh activity user se "Display over other apps" ki permission maangti hai aur floating panel shuru karti hai:
+kotlin
+package com.example.floatingutility
+
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.os.Bundle
+import android.provider.Settings
+import android.widget.Button
+import android.widget.LinearLayout
+import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
+
+class MainActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        val startButton = Button(this).apply {
+            text = "Launch Floating Panel"
+            setOnClickListener { checkOverlayPermission() }
+        }
+
+        val layout = LinearLayout(this).apply {
+            gravity = android.view.Gravity.CENTER
+            addView(startButton)
+        }
+        setContentView(layout)
+    }
+
+    private fun checkOverlayPermission() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !Settings.canDrawOverlays(this)) {
+            Toast.makeText(this, "Please allow 'Display over other apps'", Toast.LENGTH_LONG).show()
+            val intent = Intent(
+                Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                Uri.parse("package:$packageName")
+            )
+            startActivity(intent)
+        } else {
+            val serviceIntent = Intent(this, FloatingOverlayService::class.java)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                startForegroundService(serviceIntent)
+            } else {
+                startService(serviceIntent)
+            }
+        }
+    }
+}
+Use code with caution.
+Isse Kaise Test Karein:
+Android Studio mein ek naya Empty Views Activity (Kotlin) project banayein.
+Upar di gayi 4 files ko paste karein (package name com.example.floatingutility ko apne project ke package name se match kar lein).
+App run karein, Launch Floating Panel par click karein, Settings mein permission allow karein, aur aapki screen par draggable panel dikhne lagega.
+Aap is floating utility panel mein aage kya functional feature jodna chahte hain:
+Minimize / Bubble Mode (taaki panel ko chhote icon mein fold aur expand kiya ja sake)
+Live Server Sync (taaki panel ke switches aapke Node.js server par data bhej sakein)
+Stopwatch / Match Timer (custom scrims ke liye real-time timer logic)
+AI responses may include mistakes. Learn more
+
+
+
+
+Android Studio mein ek naya project banakar upar diya gaya code copy-paste karna aur APK build karna sabse aasan aur sahi tareeka hai.
+Agar aap pehli baar Android app bana rahe hain, toh apne PC/Laptop par yeh 5 simple steps follow karein:
+1. Android Studio Install Karein
+Apne Windows ya Mac laptop par Google se Android Studio download aur install karein.
+Pehli baar open karne par yeh zaroori Android SDK files download karega (is process mein internet ki zaroorat hogi).
+2. Naya Project Banayein
+Android Studio khol kar New Project par click karein.
+Empty Views Activity chunein aur Next dabayein.
+Name: FloatingUtility rakhein, Language: Kotlin chunein, aur Finish par click karein.
+3. Code Files Paste Karein
+Project load hone ke baad left side mein Project panel se in files ko kholein aur mera pichla code paste karein:
+app > manifests > AndroidManifest.xml (Permissions aur Service ke liye)
+app > res > layout par right-click karke New > Layout Resource File banayein (layout_floating_panel.xml naam se) aur UI code paste karein.
+app > java > com.example.floatingutility par right-click karke New > Kotlin Class/File banayein (FloatingOverlayService.kt naam se) aur service code paste karein.
+MainActivity.kt khol kar button aur permission wala code paste karein.
+4. Phone par Test Karein ya APK Banayein
+Phone par Direct Run: Apne Android phone ki Settings mein Developer Options > USB Debugging on karein, USB cable se laptop se jodein, aur upar Green Play (▶) button dabayein.
+APK File Banane ke Liye: Upar menu mein Build > Build Bundle(s) / APK(s) > Build APK(s) par click karein. Kuch seconds mein aapko .apk file mil jayegi jise aap apne phone mein install kar sakte hain.
+(Note: Agar aapke paas PC/Laptop nahi hai aur aap sirf Android phone se app banana chahte hain, toh Play Store ya GitHub se Sketchware Pro ya AIDE jaisa mobile IDE use kar sakte hain, lekin standard Kotlin code ke liye PC par Android Studio sabse best rehta hai.)
+Aap kis device par app banana shuru kar rahe hain:
+Windows/Mac Laptop (Android Studio setup mein madad chahiye)
+Sirf Android Phone (bina PC ke mobile par app banane ke options chahiye)
+Code mein koi error aa raha hai (error message paste karein, main fix kar dunga)
+AI responses may include mistakes. Learn more
+
+
+
+
+Haan, aap bina apne PC par koi software install kiye direct browser (cloud) mein bhi app code likh aur APK build kar sakte hain.
+Iske liye aap in 3 cloud-based tareekon ka istemal kar sakte hain:
+1. GitHub Codespaces + GitHub Actions (Sabse Best & Free)
+Aapko apne laptop ya phone ke browser mein bas ek free GitHub account banana hai:
+Code Editing: GitHub par ek repository banayein aur keyboard par . (dot) dabayein—browser mein hi poora VS Code Editor khul jayega.
+Cloud APK Build: GitHub Actions mein ek simple workflow file (.github/workflows/build.yml) add karne par GitHub ke cloud servers aapke code ko compile karke aapko seedha download karne ke liye .apk file de dete hain.
+2. Project IDX (Google ka Cloud IDE)
+Google ke Project IDX (https://google.com) par aap bina kuch install kiye browser mein Flutter ya Android projects chala sakte hain.
+Ismein browser ke andar hi ek Virtual Android Emulator bhi milta hai jahan aap apni app ko live test kar sakte hain.
+3. Online No-Code / Low-Code App Builders (Browser Based)
+Agar aapko coding aur build setup bilkul nahi karna hai, toh browser mein chalne wale drag-and-drop platforms use kar sakte hain:
+Kodular ya MIT App Inventor: Inmein aap browser ke andar blocks jod kar Android app bana sakte hain aur ek click mein APK download kar sakte hain. (Note: Standard floating overlays ke liye inmein third-party extensions lagane padte hain).
+FlutterFlow: Browser mein visual drag-and-drop se Flutter app banakar APK export kar sakte hain.
+Aap kis tareeke se shuruat karna chahte hain:
+GitHub Actions Setup (main aapko woh .yml file de sakta hoon jo browser mein code upload karte hi automatic APK bana de)
+Kodular / App Inventor Guide (bina coding ke browser mein app banane ke steps)
+Project IDX Setup (browser mein live Android emulator par app chalane ka tareeka)
+AI responses may include mistakes. Learn more
+
+
+
+
+Phone se bina PC ke app banane aur APK compile karne ke liye "GitHub + GitHub Actions" sabse accha aur 100% free tareeka hai, kyunki ismein aapke phone par koi heavy app install nahi karna padta.
+Aap apne Android phone ke browser (Chrome) se hi code upload kar sakte hain aur GitHub ka cloud server aapke liye .apk file bana kar de dega.
+Tareeka 1: Phone Browser + GitHub Actions (No Heavy Install)
+Isse aap pichla Kotlin code phone se hi APK mein badal sakte hain:
+GitHub Account Banayein: Apne phone ke Chrome browser mein github.com khol kar ek free account banayein aur New Repository create karein (naam rakhein FloatingUtility).
+Code Files Upload Karein: Repository mein Add file > Create new file par click karke project ki files banayein aur mera diya hua code copy-paste karke Commit changes dabayein.
+Automatic APK Build Setup: Repository mein ek nayi file banayein jiska naam .github/workflows/build.yml rakhein aur usmein yeh code daalein:
+yaml
+name: Build Android APK
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - name: Build Debug APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+Use code with caution.
+APK Download Karein: Jaise hi aap files save karenge, GitHub par Actions tab mein build shuru ho jayega. 2–3 minute baad wahan app-debug naam ki zip file milegi—use download karke unzip karein aur apne phone mein APK install kar lein.
+Tareeka 2: Phone Apps (Direct Mobile par Coding)
+Agar aap bina browser ke seedha apne phone mein ek app install karke coding aur build karna chahte hain, toh yeh do options hain:
+AndroidIDE (Open Source): GitHub se AndroidIDE download karein. Yeh phone par bilkul Android Studio ki tarah kaam karta hai aur offline Gradle se APK build kar sakta hai (bas phone mein kam se kam 4GB–6GB RAM aur 3GB free storage honi chahiye).
+Sketchware Pro: Agar aap coding ki jagah drag-and-drop blocks se app banana chahte hain, toh yeh phone par sabse fast APK banata hai.
+Aap phone par kis option se shuruat karna chahte hain:
+GitHub Complete Project Structure (main aapko saari zaroori Gradle files de sakta hoon taaki aap phone se copy-paste karke seedha APK build kar sakein)
+Sketchware Pro Guide (drag-and-drop se floating overlay banane ke steps)
+Backend Server Phone se Chalana (Termux ya Render ka use karke)
+AI responses may include mistakes. Learn more
+
+
+
+
+Ek lightweight (sirf ~15 KB code, jo APK banne par 2-3 MB ka hoga) 2D Car Racing Game ka complete code yahan diya gaya hai.
+Is game mein koi heavy image ya audio files nahi hain—saari graphics (road, lanes, player car, traffic cars, score, aur touch controls) seedha code se draw hoti hain, isliye yeh Android WebView (APK) ya phone ke browser mein super fast chalta hai.
+Complete Car Game Code (index.html)
+Is code mein Left/Right Touch Controls, High Score Saving, Speed Increase, aur Crash Detection sab kuch ek hi file mein hai:
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Turbo Racer 2D</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
+    body {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+    }
+    #gameContainer {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      height: 100vh;
+      background: #2c2c2c;
+      overflow: hidden;
+      box-shadow: 0 0 25px rgba(0,0,0,0.8);
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    #hud {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      right: 15px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: bold;
+      text-shadow: 1px 1px 3px #000;
+      pointer-events: none;
+    }
+    #overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 { color: #ff9800; font-size: 34px; margin-bottom: 10px; letter-spacing: 1px; }
+    p { font-size: 16px; color: #ccc; margin-bottom: 25px; }
+    button {
+      background: #ff9800;
+      color: #000;
+      border: none;
+      padding: 14px 36px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(255, 152, 0, 0.4);
+    }
+    button:active { transform: scale(0.96); }
+    .controls {
+      position: absolute;
+      bottom: 20px;
+      left: 15px;
+      right: 15px;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    .ctrl-btn {
+      width: 75px;
+      height: 75px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 28px;
+      color: #fff;
+      pointer-events: auto;
+    }
+    .ctrl-btn:active { background: rgba(255, 152, 0, 0.5); }
+  </style>
+</head>
+<body>
+
+<div id="gameContainer">
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="hud">
+    <div>Score: <span id="scoreText">0</span></div>
+    <div>Best: <span id="bestText">0</span></div>
+  </div>
+
+  <div class="controls">
+    <div class="ctrl-btn" id="leftBtn">◀</div>
+    <div class="ctrl-btn" id="rightBtn">▶</div>
+  </div>
+
+  <div id="overlay">
+    <h1 id="titleText">TURBO RACER</h1>
+    <p id="subText">Traffic se bacho aur high score banao!</p>
+    <button id="startBtn">START GAME</button>
+  </div>
+</div>
+
+<script>
+  const canvas = document.getElementById('gameCanvas');
+  const ctx = canvas.getContext('2d');
+  const overlay = document.getElementById('overlay');
+  const startBtn = document.getElementById('startBtn');
+  const titleText = document.getElementById('titleText');
+  const subText = document.getElementById('subText');
+  const scoreText = document.getElementById('scoreText');
+  const bestText = document.getElementById('bestText');
+
+  // Canvas size setup
+  function resize() {
+    canvas.width = canvas.parentElement.clientWidth;
+    canvas.height = canvas.parentElement.clientHeight;
+  }
+  window.addEventListener('resize', resize);
+  resize();
+
+  let gameRunning = false;
+  let score = 0;
+  let highScore = localStorage.getItem('turboHighScore') || 0;
+  bestText.innerText = highScore;
+
+  let speed = 5;
+  let roadOffset = 0;
+  let enemies = [];
+  let frameCount = 0;
+
+  // Player Car
+  const player = {
+    w: 44,
+    h: 78,
+    x: canvas.width / 2 - 22,
+    y: canvas.height - 150,
+    speed: 6,
+    moveLeft: false,
+    moveRight: false
+  };
+
+  // Touch & Keyboard Controls
+  const leftBtn = document.getElementById('leftBtn');
+  const rightBtn = document.getElementById('rightBtn');
+
+  leftBtn.addEventListener('touchstart', (e) => { e.preventDefault(); player.moveLeft = true; });
+  leftBtn.addEventListener('touchend', () => player.moveLeft = false);
+  rightBtn.addEventListener('touchstart', (e) => { e.preventDefault(); player.moveRight = true; });
+  rightBtn.addEventListener('touchend', () => player.moveRight = false);
+
+  leftBtn.addEventListener('mousedown', () => player.moveLeft = true);
+  leftBtn.addEventListener('mouseup', () => player.moveLeft = false);
+  rightBtn.addEventListener('mousedown', () => player.moveRight = true);
+  rightBtn.addEventListener('mouseup', () => player.moveRight = false);
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') player.moveLeft = true;
+    if (e.key === 'ArrowRight') player.moveRight = true;
+  });
+  window.addEventListener('keyup', (e) => {
+    if (e.key === 'ArrowLeft') player.moveLeft = false;
+    if (e.key === 'ArrowRight') player.moveRight = false;
+  });
+
+  // Draw Realistic Top-Down Car
+  function drawCar(x, y, w, h, bodyColor, stripeColor) {
+    // Shadow
+    ctx.fillStyle = 'rgba(0,0,0,0.4)';
+    ctx.fillRect(x + 4, y + 6, w, h);
+
+    // Tires
+    ctx.fillStyle = '#111';
+    ctx.fillRect(x - 3, y + 10, 4, 16);
+    ctx.fillRect(x + w - 1, y + 10, 4, 16);
+    ctx.fillRect(x - 3, y + h - 26, 4, 16);
+    ctx.fillRect(x + w - 1, y + h - 26, 4, 16);
+
+    // Car Body
+    ctx.fillStyle = bodyColor;
+    ctx.beginPath();
+    ctx.roundRect(x, y, w, h, 8);
+    ctx.fill();
+
+    // Racing Stripe
+    ctx.fillStyle = stripeColor;
+    ctx.fillRect(x + w / 2 - 4, y, 8, h);
+
+    // Windshield
+    ctx.fillStyle = '#1e293b';
+    ctx.fillRect(x + 6, y + 16, w - 12, 16);
+    ctx.fillRect(x + 8, y + h - 24, w - 16, 10);
+
+    // Headlights
+    ctx.fillStyle = '#fef08a';
+    ctx.fillRect(x + 5, y + 1, 8, 4);
+    ctx.fillRect(x + w - 13, y + 1, 8, 4);
+  }
+
+  function spawnEnemy() {
+    const laneMargin = 35;
+    const minX = laneMargin;
+    const maxX = canvas.width - laneMargin - 44;
+    const randomX = Math.floor(Math.random() * (maxX - minX + 1)) + minX;
+    const colors = ['#e11d48', '#2563eb', '#16a34a', '#9333ea', '#0891b2'];
+    const color = colors[Math.floor(Math.random() * colors.length)];
+
+    enemies.push({
+      x: randomX,
+      y: -90,
+      w: 44,
+      h: 78,
+      color: color
+    });
+  }
+
+  function checkCollision(a, b) {
+    return (
+      a.x + 4 < b.x + b.w - 4 &&
+      a.x + a.w - 4 > b.x + 4 &&
+      a.y + 4 < b.y + b.h - 4 &&
+      a.y + a.h - 4 > b.y + 4
+    );
+  }
+
+  function gameOver() {
+    gameRunning = false;
+    if (score > highScore) {
+      highScore = score;
+      localStorage.setItem('turboHighScore', highScore);
+      bestText.innerText = highScore;
+    }
+    titleText.innerText = 'CRASHED!';
+    subText.innerText = `Your Score: ${score} | Best: ${highScore}`;
+    startBtn.innerText = 'PLAY AGAIN';
+    overlay.style.display = 'flex';
+  }
+
+  function update() {
+    if (!gameRunning) return;
+
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Draw Grass Borders
+    ctx.fillStyle = '#1b4332';
+    ctx.fillRect(0, 0, 25, canvas.height);
+    ctx.fillRect(canvas.width - 25, 0, 25, canvas.height);
+
+    // Draw Road Side Lines
+    ctx.fillStyle = '#f8fafc';
+    ctx.fillRect(25, 0, 5, canvas.height);
+    ctx.fillRect(canvas.width - 30, 0, 5, canvas.height);
+
+    // Draw Moving Center Lane Lines
+    roadOffset += speed;
+    if (roadOffset >= 60) roadOffset = 0;
+    ctx.fillStyle = '#cbd5e1';
+    for (let y = -60 + roadOffset; y < canvas.height; y += 60) {
+      ctx.fillRect(canvas.width / 2 - 3, y, 6, 35);
+    }
+
+    // Move Player
+    if (player.moveLeft && player.x > 32) player.x -= player.speed;
+    if (player.moveRight && player.x < canvas.width - 32 - player.w) player.x += player.speed;
+    player.y = canvas.height - 150;
+
+    drawCar(player.x, player.y, player.w, player.h, '#f59e0b', '#ffffff');
+
+    // Spawn & Update Enemies
+    frameCount++;
+    const spawnRate = Math.max(35, 85 - Math.floor(score / 5));
+    if (frameCount % spawnRate === 0) spawnEnemy();
+
+    for (let i = enemies.length - 1; i >= 0; i--) {
+      const e = enemies[i];
+      e.y += speed;
+      drawCar(e.x, e.y, e.w, e.h, e.color, '#111111');
+
+      if (checkCollision(player, e)) {
+        gameOver();
+        return;
+      }
+
+      if (e.y > canvas.height) {
+        enemies.splice(i, 1);
+        score++;
+        scoreText.innerText = score;
+        if (score % 10 === 0) speed += 0.5; // Increase difficulty
+      }
+    }
+
+    requestAnimationFrame(update);
+  }
+
+  startBtn.addEventListener('click', () => {
+    score = 0;
+    speed = 5;
+    enemies = [];
+    frameCount = 0;
+    player.x = canvas.width / 2 - 22;
+    scoreText.innerText = '0';
+    overlay.style.display = 'none';
+    gameRunning = true;
+    update();
+  });
+</script>
+</body>
+</html>
+Use code with caution.
+Phone se Ise 2–3 MB ki Android APK Kaise Banayein:
+Apne phone par is code ko index.html naam se save karein (aap QuickEdit ya phone ke File Manager se bana sakte hain).
+Chrome mein is file ko open karke turant khel kar check kar lein.
+Ise install karne wali 2 MB ki APK banane ke liye aap apne phone par Website 2 APK Builder (ya GitHub Actions + Android WebView) use kar sakte hain—bas index.html select karein, game ka icon lagayein, aur aapki APK tayyar ho jayegi.
+Aap is car game mein kaun sa naya feature add karwana chahte hain:
+Nitro Boost & Coins (raste mein coins collect karne aur speed boost button ka feature)
+Sound Effects (bina kisi external MP3 file ke code se engine aur crash sound)
+Android WebView Wrapper Code (jisse aap GitHub Actions se iski direct APK build kar sakein)
+AI responses may include mistakes. Learn more
+
+
+
+
+AI Mode response is ready
